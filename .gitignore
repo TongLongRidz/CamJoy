@@ -1,0 +1,12 @@
+# Compiled binaries & build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Temporary / OS files
+*.log
+.DS_Store
+Thumbs.db
